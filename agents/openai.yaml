@@ -1,0 +1,7 @@
+interface:
+  display_name: "拆了么"
+  short_description: "用 Image2 和拆了么 CLI 将图片重建为可编辑 PPTX"
+  icon_small: "./assets/app-icon-small.svg"
+  icon_large: "./assets/app-icon.png"
+  brand_color: "#509CF8"
+  default_prompt: "使用 $clm 按 Image2 重建流程把这张图片、截图或单页 PDF 还原为可编辑 PPTX。"
